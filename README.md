@@ -57,7 +57,7 @@ lineageguard audit examples/basic-lineage
 
 Commands accept either a project directory containing `lineage.yaml` or a direct path to a manifest file. `--format json` returns deterministic machine-readable reports.
 
-The basic example contains synthetic source and artifact files. Its report source is pinned to a local snapshot, then feeds a normalized artifact and a derived summary. Two additional sources are explicitly unknown and unavailable. `validate` and `verify` succeed; `audit` exits 1 and reports those deliberate provenance gaps.
+The basic example contains synthetic source and artifact files. Its report source is pinned to a local snapshot, then feeds a normalized artifact and a derived summary. Two additional sources are explicitly unknown and unavailable. `validate` and `verify` succeed; `audit` exits 1 and reports those two gaps.
 
 ## Manifest version 1
 
